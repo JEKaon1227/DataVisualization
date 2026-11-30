@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table1",
+  "source_file": "table1.sas",
+  "source_blob_sha": "e4593099921977e635eed0f7b08a9d7d22e18dc8",
+  "source_commit": "f493a8fe243328a2fb2a658bab208be49cfe1350",
+  "notes": "Reads the 50 survey rows into table1 and prints them. Only edit: libname path redirected to '.'."
+}
