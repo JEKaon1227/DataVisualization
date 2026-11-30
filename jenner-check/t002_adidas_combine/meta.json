@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adidas_combine",
+  "source_file": "Adidas Product Assignment.sas",
+  "source_blob_sha": "9c677d568ed25c0187e92781f00733e55069d00a",
+  "source_commit": "f493a8fe243328a2fb2a658bab208be49cfe1350",
+  "notes": "Stacks table1-table4 (inlined from the four table scripts in autoexec) into combined and prints it. Only edit: libname path redirected to '.'."
+}
